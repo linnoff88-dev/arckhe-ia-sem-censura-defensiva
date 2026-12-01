@@ -1,6 +1,6 @@
 # IA sin censura, bien utilizada — tu propio modelo para seguridad defensiva
 
-[![IA sin censura, bien utilizada](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![IA sin censura, bien utilizada](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-sem-censura-defensiva/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Este es un kit gratuito de ARCKHÉ, en portugués, para quienes estudian segurid
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-ia-sem-censura-defensiva/
 
 ## ⚠️ Uso defensivo
 
@@ -58,8 +58,8 @@ Quién participa: 🧠 tú en una sesión con el asistente · ⚙️ script del 
 
 | Elemento | Ubicación | Quién participa |
 |---|---|---|
-| Guía (PT/EN/ES) | `guia/index.html`, `guia/en/`, `guia/es/` → https://linnoff88-dev.github.io/ | 🧠 sesión ARCKHÉ → ⚙️ GitHub Pages mediante Actions |
-| Video explicativo | MP4 fuera del repo; release `video-v1.0.0` + reproductor en `videos/` → https://linnoff88-dev.github.io/ | ⚙️ `python3 scripts/publica.py` |
+| Guía (PT/EN/ES) | `guia/index.html`, `guia/en/`, `guia/es/` → https://linnoff88-dev.github.io/arckhe-ia-sem-censura-defensiva/ | 🧠 sesión ARCKHÉ → ⚙️ GitHub Pages mediante Actions |
+| Video explicativo | MP4 fuera del repo; release `video-v1.0.0` + reproductor en `videos/` → https://linnoff88-dev.github.io/arckhe-ia-sem-censura-defensiva/ | ⚙️ `python3 scripts/publica.py` |
 
 ## Estructura
 

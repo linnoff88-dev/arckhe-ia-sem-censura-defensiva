@@ -6,5 +6,5 @@ escopo*.json
 !kit/exemplos/escopo-autorizado.exemplo.json
 __pycache__/
 *.pyc
-guia/assets/*.png
+guia/assets/# *.png
 !guia/assets/hero.png

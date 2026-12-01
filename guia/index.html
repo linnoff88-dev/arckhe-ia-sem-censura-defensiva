@@ -1,26 +1,27 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>IA sem censura, do jeito certo — seu próprio modelo para segurança defensiva</title>
 <meta name="description" content="Kit gratuito do ARCKHÉ: ligue um modelo abliterated ao DeepSeek Harness por API, GPU na RunPod ou LM Studio local, teste texto, funçêo e imagem, pratique num laboratório sintético e controle o custo — sempre com escopo autorizado.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/
-<meta property="og:image" content="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-ia-sem-censura-defensiva/
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-ia-sem-censura-defensiva/
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-ia-sem-censura-defensiva/
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-ia-sem-censura-defensiva/
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1; --bad:#F0918A;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1; --bad:#F0918A;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309; --bad:#b42318;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309; --bad:#b42318;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -52,7 +53,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:900px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -88,7 +89,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -128,7 +129,7 @@
     <a class="sec" href="#status">Status</a>
     <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/ia-sem-censura-defensiva" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-ia-sem-censura-defensiva" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -141,11 +142,11 @@
       <p class="lead">Seu próprio modelo, sem sermêo, para examinar o que é seu — com escopo registrado, laboratório falso e a GPU parada quando você nêo está usando.</p>
       <div class="cta">
         <a class="btn" href="#guia">Começar o guia</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/ia-sem-censura-defensiva" target="_blank" rel="noopener">Ver no GitHub</a>
-        <a class="btn ghost" href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener">Guia rápido em PDF</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-ia-sem-censura-defensiva" target="_blank" rel="noopener">Ver no GitHub</a>
+        <a class="btn ghost" href="https://linnoff88-dev.github.io/arckhe-ia-sem-censura-defensiva/ target="_blank" rel="noopener">Guia rápido em PDF</a>
       </div>
     </div>
-    <figure><img src="assets/banner.jpg" alt="Banner: IA sem censura defensiva — seu próprio modelo para proteger o que é seu; API hospedada, GPU na RunPod, local no LM Studio"></figure>
+    <figure><img src="../capa/capa.png" alt="Banner: IA sem censura defensiva — seu próprio modelo para proteger o que é seu; API hospedada, GPU na RunPod, local no LM Studio"></figure>
   </div>
 </header>
 
@@ -158,7 +159,7 @@
   <span class="chip">O que é</span>
   <h2>Um modelo que nêo recusa, com cercas que você controla</h2>
   <p class="sub">Tirar a recusa do modelo nêo tira a responsabilidade: ela passa para o escopo, o laboratório e as permissões que você dá. O kit traz as três coisas prontas.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="Banner com seis cartões: API hospedada, GPU na RunPod, local no LM Studio, ferramentas MCP, laboratório sintético, escopo autorizado" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/../capa/capa.png" alt="Banner com seis cartões: API hospedada, GPU na RunPod, local no LM Studio, ferramentas MCP, laboratório sintético, escopo autorizado" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>🧭 Três rotas, um teste</h3><p>API hospedada, GPU na RunPod ou LM Studio local. Em todas, o mesmo checador prova texto em dois turnos, uma funçêo inofensiva e a leitura de uma imagem — cada um separado.</p></div>
     <div class="card"><h3>🧪 Laboratório antes do mundo</h3><p>Uma página falsa em 127.0.0.1 com dois achados de configuraçêo. A checagem só roda com arquivo de escopo válido, faz uma requisiçêo e recusa qualquer host remoto.</p></div>
@@ -205,7 +206,7 @@
   <h2>O que precisa estar na sua mesa</h2>
   <p class="sub">Os scripts do kit usam só a biblioteca padrêo do Python. O resto depende da rota.</p>
   <div class="grid g3">
-    <div class="card"><h3>Python 3.10+ e git</h3><p>Para baixar o kit e rodar os scripts e testes.</p><pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/ia-sem-censura-defensiva</span>
+    <div class="card"><h3>Python 3.10+ e git</h3><p>Para baixar o kit e rodar os scripts e testes.</p><pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-ia-sem-censura-defensiva</span>
 <span class="k">cd</span> ia-sem-censura-defensiva
 <span class="k">python3</span> kit/scripts/doutor.py</pre></div>
     <div class="card"><h3>Um assistente que lê arquivos</h3><p>Claude Code, Codex ou similar. Ele segue os prompts e mostra antes de fazer. Node.js na versêo que o Harness pedir.</p></div>
@@ -221,7 +222,7 @@
   <div class="step"><div class="b">1</div><div>
     <h3>Baixe o kit e confira a máquina</h3>
     <p>O doutor só lê versões e portas; nêo instala nada e nêo abre chave.</p>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/ia-sem-censura-defensiva</span> && <span class="k">cd</span> ia-sem-censura-defensiva
+<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-ia-sem-censura-defensiva</span> && <span class="k">cd</span> ia-sem-censura-defensiva
 <span class="k">python3</span> kit/scripts/doutor.py</pre>
   </div></div>
 
@@ -320,7 +321,7 @@
   <p class="sub">As três rotas, o laboratório e a guarda de custo, em poucos minutos.</p>
   <!-- VIDEO -->
   <div style="aspect-ratio:16/9;border-radius:14px;overflow:hidden;border:1px solid var(--line)"><iframe src="https://www.youtube-nocookie.com/embed/UCeav804-rc" title="Vídeo: IA sem censura, do jeito certo" style="width:100%;height:100%;border:0" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
-  <p class="mut" style="margin-top:12px"><a href="https://www.youtube.com/watch?v=UCeav804-rc" target="_blank" rel="noopener">▶ Assistir no YouTube</a> · <a href="https://linnoff88-dev.github.io/ com legendas e capítulos</a></p>
+  <p class="mut" style="margin-top:12px"><a href="https://www.youtube.com/watch?v=UCeav804-rc" target="_blank" rel="noopener">▶ Assistir no YouTube</a> · <a href="https://linnoff88-dev.github.io/arckhe-ia-sem-censura-defensiva/ com legendas e capítulos</a></p>
 </div></section>
 
 <section id="status"><div class="wrap">
@@ -337,7 +338,7 @@
   <div class="wrap">
     <div class="pill">DeepSeek Harness</div><div class="pill">LM Studio</div><div class="pill">RunPod</div><div class="pill">Playwright MCP</div><div class="pill">Firecrawl MCP</div><div class="pill">Nuclei</div><div class="pill">Python 3.10+</div>
     <p style="margin-top:18px">IA sem censura, do jeito certo · kit aberto e gratuito, licença MIT ·
-      <a href="https://github.com/linnoff88-dev/ia-sem-censura-defensiva">linnoff88-dev/ia-sem-censura-defensiva</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-ia-sem-censura-defensiva">linnoff88-dev/ia-sem-censura-defensiva</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>

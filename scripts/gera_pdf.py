@@ -98,7 +98,7 @@ def main():
   <img src="data:image/png;base64,{capa}" alt="">
   <div class="aviso"><b>Uso defensivo.</b> Só sistemas seus ou com permissêo por escrito do dono, dentro do escopo
   combinado. Credenciais fora do chat. Confira o que a IA encontrar antes de agir.</div>
-  <div class="rodape"><span>github.com/linnoff88-dev/ia-sem-censura-defensiva</span><span>ARCKHÉ AI</span></div>
+  <div class="rodape"><span>github.com/linnoff88-dev/arckhe-ia-sem-censura-defensiva</span><span>ARCKHÉ AI</span></div>
 </section>"""]
     itens = "".join(f"<li>{html.escape(t)}</li>" for _, t in ORDEM) + "<li>Os 9 prompts</li>"
     partes.append(f'<section class="secao sumario"><h1>O que tem aqui</h1><ol>{itens}</ol>'

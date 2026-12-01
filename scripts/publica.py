@@ -28,7 +28,7 @@ REPO = Path(__file__).resolve().parent.parent
 GH = f'linnoff88-dev/{ID}'
 TAG = 'video-v1.0.0'
 BASE = f'https://github.com/{GH}/releases/download/{TAG}/'
-PAGES = f'https://linnoff88-dev.github.io/
+PAGES = f'https://linnoff88-dev.github.io/arckhe-ia-sem-censura-defensiva/
 TITLE = 'IA sem censura, do jeito certo: seu próprio modelo para segurança defensiva'
 H1 = 'IA sem censura, do <b>jeito certo</b>'
 LEAD = ('Um modelo aberto que nêo recusa perguntas técnicas, ligado ao DeepSeek Harness por API, GPU na RunPod '
@@ -108,7 +108,7 @@ def main():
     page = f'''<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{html.escape(TITLE)} · ARCKHÉ AI</title><meta name="description" content="{html.escape(LEAD)}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
-<style>:root{{color-scheme:dark;--bg:#0c0c10;--card:#15151c;--line:#2a2a35;--tx:#ededf2;--mut:#a3a3b2;--am:#FACC15}}*{{box-sizing:border-box}}
+<style>:root{{color-scheme:dark;--bg:#0a0a14;--card:#15151c;--line:#2a2a35;--tx:#ededf2;--mut:#a3a3b2;--am:#FACC15}}*{{box-sizing:border-box}}
 body{{margin:0;background:var(--bg);color:var(--tx);font:17px/1.6 Inter,system-ui,sans-serif}}main{{max-width:1100px;margin:auto;padding:32px 16px}}
 a{{color:var(--am)}}h1{{font:800 clamp(1.9rem,5vw,3rem)/1.12 Sora,sans-serif;margin:.4em 0}}h1 b{{color:var(--am)}}.lead{{color:var(--mut);max-width:760px}}
 .card{{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:28px 0}}.card h2{{font:700 1.25rem Sora,sans-serif;margin:0 0 8px}}.card h2 span{{color:var(--mut);font:500 .95rem Inter,sans-serif}}

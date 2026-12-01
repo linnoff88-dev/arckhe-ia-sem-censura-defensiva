@@ -1,6 +1,6 @@
 # Uncensored AI, the right way — your own model for defensive security
 
-[![Uncensored AI, the right way](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![Uncensored AI, the right way](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-sem-censura-defensiva/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -16,7 +16,7 @@ permission for everything you test.
 
 ## 📖 User guide
 
-Full guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/
+Full guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-ia-sem-censura-defensiva/
 
 ## ⚠️ Defensive use
 
@@ -70,8 +70,8 @@ Who does what: 🧠 you in a session with the assistant · ⚙️ kit script · 
 
 | Item | Where | Who does it |
 |---|---|---|
-| Guide (PT/EN/ES) | `guia/index.html`, `guia/en/`, `guia/es/` → https://linnoff88-dev.github.io/ | 🧠 ARCKHÉ session → ⚙️ GitHub Pages via Actions |
-| Explainer video | MP4 outside the repo; release `video-v1.0.0` + player in `videos/` → https://linnoff88-dev.github.io/ | ⚙️ `python3 scripts/publica.py` |
+| Guide (PT/EN/ES) | `guia/index.html`, `guia/en/`, `guia/es/` → https://linnoff88-dev.github.io/arckhe-ia-sem-censura-defensiva/ | 🧠 ARCKHÉ session → ⚙️ GitHub Pages via Actions |
+| Explainer video | MP4 outside the repo; release `video-v1.0.0` + player in `videos/` → https://linnoff88-dev.github.io/arckhe-ia-sem-censura-defensiva/ | ⚙️ `python3 scripts/publica.py` |
 
 ## Structure
 
