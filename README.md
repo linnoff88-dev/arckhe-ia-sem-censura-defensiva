@@ -1,6 +1,6 @@
 # IA sem censura, do jeito certo — seu próprio modelo para segurança defensiva
 
-[![IA sem censura, do jeito certo](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-sem-censura-defensiva/guia/)
+[![IA sem censura, do jeito certo](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-sem-censura-defensiva/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -107,4 +107,4 @@ Playwright, Firecrawl e os modelos citados são de seus autores, cada um com os 
 
 ---
 
-Conteúdo aberto e gratuito do **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ia-sem-censura-defensiva)**.
+Conteúdo aberto e gratuito do **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ia-sem-censura-defensiva/guia/index.html)**.
