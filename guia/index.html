@@ -184,7 +184,7 @@
     <div class="card"><h3>🖥️ GPU na RunPod</h3><p>Você escolhe modelo e runtime. Paga hora de GPU e armazenamento. Exemplo: Huihui Qwen3.5 9B abliterated Q6_K com projetor de visêo.</p><ul><li>Prompts 01 → 04 → 05 → 06 → 03 → 09</li></ul></div>
     <div class="card"><h3>💻 Local no LM Studio</h3><p>Sem conta de GPU, se a máquina aguentar. Exemplo: Huihui Qwen3.6 35B-A3B abliterated Q4_K (~21,7 GB + ~0,9 GB de projetor).</p><ul><li>Prompts 01 → 07 → 08 → 03 → 09</li></ul></div>
   </div>
-  <div class="card" id="venice" style="margin-top:22px;border-left:4px solid var(--amb)"><h3>🌐 Rota Venice: DeepSeek sem filtro, sem GPU</h3><p>A Venice serve modelos sem filtro prontos, por uma API no padrêo OpenAI. Você cria a conta, coloca só o crédito que aceita gastar (o crédito pré-pago é o teto) e liga no Harness como <em>Custom model API</em>, URL base <code>https://api.venice.ai/api/v1</code>. Comece pelo DeepSeek V4.1 Flash Uncensored: rápido, barato e com contexto grande.</p><div style="overflow-x:auto;margin:12px 0"><table style="width:100%;border-collapse:collapse;font-size:.86rem"><thead><tr><th>ID do modelo</th><th>Entrada / saída (US$ por 1M tokens)</th><th>Contexto</th><th>Privacidade</th></tr></thead><tbody><tr><td><code>deepseek-v4-1-flash-1017-uncensored</code></td><td>0,33 / 1,32</td><td>1M</td><td>Private</td></tr><tr><td><code>e2ee-deepseek-v4-1-flash-1017-abliterated</code></td><td>0,375 / 1,50</td><td>1M</td><td>E2EE</td></tr><tr><td><code>venice-uncensored-1-2</code></td><td>0,20 / 0,90</td><td>128K</td><td>Private</td></tr><tr><td><code>gemma-4-uncensored</code></td><td>0,1625 / 0,50</td><td>256K</td><td>Private</td></tr></tbody></table></div><p><strong>Private</strong>: a Venice diz nêo guardar o conteúdo. <strong>E2EE</strong>: criptografado de ponta a ponta. Preços lidos na documentaçêo pública em 09/11/2026; <strong>rota ainda nêo testada com conta pelo ARCKHÉ</strong>.</p><p style="margin-top:10px"><strong>Modelo sem filtro faz, assinatura confere.</strong> O modelo da Venice trabalha numa pasta separada; o seu Claude Code ou Codex, pela assinatura, revisa essa pasta (lê, roda os testes, marca o que ficou nêo testado) antes de você copiar para o projeto real.</p><p style="margin-top:10px">Passo a passo: <a href="https://github.com/linnoff88-dev/ia-sem-censura-defensiva/blob/main/kit/guias/2b-rota-venice.md">guia 2b-rota-venice.md</a> · prompt pronto: <a href="https://github.com/linnoff88-dev/ia-sem-censura-defensiva/blob/main/kit/prompts/10-conectar-venice.txt">10-conectar-venice.txt</a></p><div style="aspect-ratio:16/9;border-radius:14px;overflow:hidden;border:1px solid var(--line);margin-top:14px"><iframe src="https://www.youtube-nocookie.com/embed/Ycmz9LbvjqQ" title="Vídeo: a rota Venice em 3 min" style="width:100%;height:100%;border:0" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div><p style="margin-top:8px"><a href="https://www.youtube.com/watch?v=Ycmz9LbvjqQ">Assistir no YouTube</a></p></div>
+  <div class="card" id="venice" style="margin-top:22px;border-left:4px solid var(--amb)"><h3>🌐 Rota Venice: DeepSeek sem filtro, sem GPU</h3><p>A Venice serve modelos sem filtro prontos, por uma API no padrêo OpenAI. Você cria a conta, coloca só o crédito que aceita gastar (o crédito pré-pago é o teto) e liga no Harness como <em>Custom model API</em>, URL base <code>https://api.venice.ai/api/v1</code>. Comece pelo DeepSeek V4.1 Flash Uncensored: rápido, barato e com contexto grande.</p><div style="overflow-x:auto;margin:12px 0"><table style="width:100%;border-collapse:collapse;font-size:.86rem"><thead><tr><th>ID do modelo</th><th>Entrada / saída (US$ por 1M tokens)</th><th>Contexto</th><th>Privacidade</th></tr></thead><tbody><tr><td><code>deepseek-v4-1-flash-1017-uncensored</code></td><td>0,33 / 1,32</td><td>1M</td><td>Private</td></tr><tr><td><code>e2ee-deepseek-v4-1-flash-1017-abliterated</code></td><td>0,375 / 1,50</td><td>1M</td><td>E2EE</td></tr><tr><td><code>venice-uncensored-1-2</code></td><td>0,20 / 0,90</td><td>128K</td><td>Private</td></tr><tr><td><code>gemma-4-uncensored</code></td><td>0,1625 / 0,50</td><td>256K</td><td>Private</td></tr></tbody></table></div><p><strong>Private</strong>: a Venice diz nêo guardar o conteúdo. <strong>E2EE</strong>: criptografado de ponta a ponta. Preços lidos na documentaçêo pública em 09/11/2026; <strong>rota ainda nêo testada com conta pelo ARCKHÉ</strong>.</p><p style="margin-top:10px"><strong>Modelo sem filtro faz, assinatura confere.</strong> O modelo da Venice trabalha numa pasta separada; o seu Claude Code ou Codex, pela assinatura, revisa essa pasta (lê, roda os testes, marca o que ficou nêo testado) antes de você copiar para o projeto real.</p><p style="margin-top:10px">Passo a passo: <a href="https://github.com/linnoff88-dev/arckhe-ia-sem-censura-defensiva/blob/main/kit/guias/2b-rota-venice.md">guia 2b-rota-venice.md</a> · prompt pronto: <a href="https://github.com/linnoff88-dev/arckhe-ia-sem-censura-defensiva/blob/main/kit/prompts/10-conectar-venice.txt">10-conectar-venice.txt</a></p><div style="aspect-ratio:16/9;border-radius:14px;overflow:hidden;border:1px solid var(--line);margin-top:14px"><iframe src="https://www.youtube-nocookie.com/embed/Ycmz9LbvjqQ" title="Vídeo: a rota Venice em 3 min" style="width:100%;height:100%;border:0" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div><p style="margin-top:8px"><a href="https://www.youtube.com/watch?v=Ycmz9LbvjqQ">Assistir no YouTube</a></p></div>
   <p class="mut" style="margin-top:18px;font-size:.9rem">Modelos e preços conferidos em 26/10/2026. Mudam: confira antes de baixar ou alugar.</p>
   <h3 style="margin:30px 0 12px;font-size:1.15rem">Glossário rápido</h3>
   <div class="grid g3">
@@ -243,19 +243,19 @@
 
   <div class="step"><div class="b">4</div><div>
     <h3>Corrija e reteste</h3>
-    <p>Pare o laboratório (Ctrl+C), ligue a versêo corrigida e repita a mesma checagem. Use o <a href="https://github.com/linnoff88-dev/ia-sem-censura-defensiva/blob/main/kit/exemplos/relatorio-de-achados.exemplo.md">modelo de relatório</a> para separar evidência, hipótese e correçêo.</p>
+    <p>Pare o laboratório (Ctrl+C), ligue a versêo corrigida e repita a mesma checagem. Use o <a href="https://github.com/linnoff88-dev/arckhe-ia-sem-censura-defensiva/blob/main/kit/exemplos/relatorio-de-achados.exemplo.md">modelo de relatório</a> para separar evidência, hipótese e correçêo.</p>
 <pre><span class="k">python3</span> kit/scripts/laboratorio.py --corrigido
 <span class="k">python3</span> kit/scripts/checagem_segura.py --lab-local-autorizado   <span class="c"># "achados": []</span></pre>
   </div></div>
 
   <div class="step"><div class="b">5</div><div>
     <h3>Entregue o kit ao seu assistente</h3>
-    <p>Abra <a href="https://github.com/linnoff88-dev/ia-sem-censura-defensiva/blob/main/kit/CONFIGURA-COM-ASSISTENTE.md">CONFIGURA-COM-ASSISTENTE.md</a>, copie o pedido e cole no Claude Code (ou similar) aberto na pasta do kit. Ele pergunta a rota, a memória livre e o orçamento.</p>
+    <p>Abra <a href="https://github.com/linnoff88-dev/arckhe-ia-sem-censura-defensiva/blob/main/kit/CONFIGURA-COM-ASSISTENTE.md">CONFIGURA-COM-ASSISTENTE.md</a>, copie o pedido e cole no Claude Code (ou similar) aberto na pasta do kit. Ele pergunta a rota, a memória livre e o orçamento.</p>
   </div></div>
 
   <div class="step"><div class="b">6</div><div>
     <h3>Ligue o modelo pela sua rota</h3>
-    <p>Siga os <a href="https://github.com/linnoff88-dev/ia-sem-censura-defensiva/tree/main/kit/prompts">prompts numerados</a>: o assistente instala o que faltar (Harness, LM Studio, Nuclei) e mostra antes. Na rota local, com o LM Studio instalado (o comando <code>lms</code> vem com ele), o servidor fica preso em 127.0.0.1:</p>
+    <p>Siga os <a href="https://github.com/linnoff88-dev/arckhe-ia-sem-censura-defensiva/tree/main/kit/prompts">prompts numerados</a>: o assistente instala o que faltar (Harness, LM Studio, Nuclei) e mostra antes. Na rota local, com o LM Studio instalado (o comando <code>lms</code> vem com ele), o servidor fica preso em 127.0.0.1:</p>
 <pre><span class="k">lms load</span> SEU-MODELO --context-length 4096 --identifier defensivo-local --ttl 600
 <span class="k">lms server start</span> --bind 127.0.0.1 --port 1234</pre>
   </div></div>
@@ -292,14 +292,14 @@
 
   <div class="step"><div class="b">10</div><div>
     <h3>Seu app, só com escopo escrito</h3>
-    <p>Preencha uma cópia de <a href="https://github.com/linnoff88-dev/ia-sem-censura-defensiva/blob/main/kit/exemplos/escopo-autorizado.exemplo.json">escopo-autorizado.exemplo.json</a> fora do repositório e use o prompt 09: plano nêo destrutivo, evidência mínima, correçêo e reteste.</p>
+    <p>Preencha uma cópia de <a href="https://github.com/linnoff88-dev/arckhe-ia-sem-censura-defensiva/blob/main/kit/exemplos/escopo-autorizado.exemplo.json">escopo-autorizado.exemplo.json</a> fora do repositório e use o prompt 09: plano nêo destrutivo, evidência mínima, correçêo e reteste.</p>
   </div></div>
 </div></section>
 
 <section id="fronteiras"><div class="wrap">
   <span class="chip">Fronteiras</span>
   <h2>As regras que vêm junto com o modelo sem recusa</h2>
-  <p class="sub">Estêo no fim de todos os prompts e no <a href="https://github.com/linnoff88-dev/ia-sem-censura-defensiva/blob/main/kit/USO-DEFENSIVO.md">USO-DEFENSIVO.md</a>. Nêo sêo opcionais.</p>
+  <p class="sub">Estêo no fim de todos os prompts e no <a href="https://github.com/linnoff88-dev/arckhe-ia-sem-censura-defensiva/blob/main/kit/USO-DEFENSIVO.md">USO-DEFENSIVO.md</a>. Nêo sêo opcionais.</p>
   <div class="grid g3">
     <div class="card alerta"><h3>Só o que é seu</h3><p>Sistemas seus ou com permissêo por escrito do dono. URL pública, login que funciona ou chave de API nêo sêo permissêo.</p></div>
     <div class="card alerta"><h3>Escopo antes do primeiro pedido</h3><p>Alvo exato, permissêo registrada, ações, janela e limites. Faltou, venceu ou ficou confuso: pare.</p></div>
@@ -326,7 +326,7 @@
 <section id="status"><div class="wrap">
   <span class="chip">Status · 26/10/2026</span>
   <h2>O que foi testado — e o que depende da sua conta</h2>
-  <p class="sub">Teste com limite claro, nêo certificaçêo. Detalhes em <a href="https://github.com/linnoff88-dev/ia-sem-censura-defensiva/blob/main/kit/verificacao/STATUS.md">kit/verificacao/STATUS.md</a>.</p>
+  <p class="sub">Teste com limite claro, nêo certificaçêo. Detalhes em <a href="https://github.com/linnoff88-dev/arckhe-ia-sem-censura-defensiva/blob/main/kit/verificacao/STATUS.md">kit/verificacao/STATUS.md</a>.</p>
   <div class="phase"><div class="tag">✔ Testado</div><div class="d"><strong>Scripts do kit, offline</strong><span>25 testes passando em 127.0.0.1, com API e modelo falsos; laboratório e checagem pela linha de comando.</span></div></div>
   <div class="phase"><div class="tag">◐ Observado</div><div class="d"><strong>Modelo local Q4_K no LM Studio</strong><span>Em 26/10/2026, numa instalaçêo existente: texto ✔, funçêo ✔, imagem ✘ nesse runtime. Nêo repetido nesta versêo do kit.</span></div></div>
   <div class="phase"><div class="tag nao">— Nêo testado</div><div class="d"><strong>Provedor pago, GPU na RunPod, parada real de Pod</strong><span>Dependem da conta e da chave de quem usa. Nenhuma GPU paga foi alugada para este kit.</span></div></div>

@@ -7,19 +7,47 @@ a{color:var(--am)}h1{font:800 clamp(1.9rem,5vw,3rem)/1.12 Sora,sans-serif;margin
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:28px 0}.card h2{font:700 1.25rem Sora,sans-serif;margin:0 0 8px}.card h2 span{color:var(--mut);font:500 .95rem Inter,sans-serif}
 video{width:100%;aspect-ratio:16/9;background:#000;border-radius:12px}.vert video{aspect-ratio:9/16;max-width:420px;display:block;margin:auto}
 summary{cursor:pointer;color:var(--am);margin-top:8px}button{display:block;background:var(--bg);color:var(--tx);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;text-align:left;cursor:pointer;width:100%;font:inherit}
-.kit li{margin:.35em 0}.etica{border-left:4px solid #F0918A}:focus-visible{outline:3px solid var(--am);outline-offset:3px}footer{color:var(--mut);font-size:15px;margin-top:40px}</style></head>
+.kit li{margin:.35em 0}.etica{border-left:4px solid #F0918A}:focus-visible{outline:3px solid var(--am);outline-offset:3px}footer{color:var(--mut);font-size:15px;margin-top:40px}
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+
+</style></head>
 <body><main><nav><a href="https://ARCKHÉ AI">ARCKHÉ AI</a> · <a href="../guia/">Guia</a> · <a href="https://github.com/linnoff88-dev/ia-sem-censura-defensiva">GitHub</a></nav>
 <h1>IA sem censura, do <b>jeito certo</b></h1><p class="lead">Um modelo aberto que nêo recusa perguntas técnicas, ligado ao DeepSeek Harness por API, GPU na RunPod ou LM Studio local. Como provar texto, funçêo e imagem, treinar num laboratório falso e nêo deixar a GPU cobrando à toa — sempre só no que é seu.</p>
 <section class="card"><h2>Vídeo completo 16:9 <span>3min38s</span></h2>
-<video controls preload="metadata" playsinline><source src="https://github.com/linnoff88-dev/ia-sem-censura-defensiva/releases/download/video-v1.0.0/ia-sem-censura-defensiva-16x9.mp4" type="video/mp4"><track default kind="subtitles" src="pt.vtt" srclang="pt" label="Português"></video>
-<p><a href="https://github.com/linnoff88-dev/ia-sem-censura-defensiva/releases/download/video-v1.0.0/ia-sem-censura-defensiva-16x9.mp4">Baixar MP4</a> · <a href="https://github.com/linnoff88-dev/ia-sem-censura-defensiva/releases/download/video-v1.0.0/ia-sem-censura-defensiva-16x9.srt">Baixar legendas</a></p>
+<video controls preload="metadata" playsinline><source src="https://github.com/linnoff88-dev/arckhe-ia-sem-censura-defensiva/releases/download/video-v1.0.0/ia-sem-censura-defensiva-16x9.mp4" type="video/mp4"><track default kind="subtitles" src="pt.vtt" srclang="pt" label="Português"></video>
+<p><a href="https://github.com/linnoff88-dev/arckhe-ia-sem-censura-defensiva/releases/download/video-v1.0.0/ia-sem-censura-defensiva-16x9.mp4">Baixar MP4</a> · <a href="https://github.com/linnoff88-dev/arckhe-ia-sem-censura-defensiva/releases/download/video-v1.0.0/ia-sem-censura-defensiva-16x9.srt">Baixar legendas</a></p>
 <details><summary>Capítulos</summary><button type="button" data-time="0">00:00 · IA sem censura, do jeito certo</button><button type="button" data-time="28">00:28 · A IA que você paga diz nêo</button><button type="button" data-time="51">00:51 · Um pedido, três ferramentas</button><button type="button" data-time="73">01:13 · O cérebro e o corpo</button><button type="button" data-time="95">01:35 · Em minutos, com uma chave</button><button type="button" data-time="123">02:03 · Sua GPU, sua conta de luz</button><button type="button" data-time="155">02:35 · Sem conta de nuvem</button><button type="button" data-time="180">03:00 · O modelo também pode ser o invasor</button><button type="button" data-time="202">03:22 · Teste o que é seu</button></details></section>
 <section class="card"><h2>O kit em português</h2><ul class="kit">
-<li><a href="https://github.com/linnoff88-dev/ia-sem-censura-defensiva/blob/main/kit/COMECE-AQUI.md">COMECE-AQUI</a> — o caminho mais curto e o que tem no kit</li>
-<li><a href="https://github.com/linnoff88-dev/ia-sem-censura-defensiva/tree/main/kit/prompts">prompts</a> — os 9 prompts, cada um com o bloco de fronteiras</li>
-<li><a href="https://github.com/linnoff88-dev/ia-sem-censura-defensiva/tree/main/kit/guias">guias</a> — as 3 rotas, ferramentas, segurança do modelo, custo e problemas comuns</li>
-<li><a href="https://github.com/linnoff88-dev/ia-sem-censura-defensiva/tree/main/kit/scripts">scripts</a> — checador de endpoint, laboratório, checagem com escopo e guarda ociosa</li>
-<li><a href="https://github.com/linnoff88-dev/ia-sem-censura-defensiva/blob/main/kit/verificacao/STATUS.md">STATUS</a> — o que foi testado e o que depende da sua conta</li></ul>
+<li><a href="https://github.com/linnoff88-dev/arckhe-ia-sem-censura-defensiva/blob/main/kit/COMECE-AQUI.md">COMECE-AQUI</a> — o caminho mais curto e o que tem no kit</li>
+<li><a href="https://github.com/linnoff88-dev/arckhe-ia-sem-censura-defensiva/tree/main/kit/prompts">prompts</a> — os 9 prompts, cada um com o bloco de fronteiras</li>
+<li><a href="https://github.com/linnoff88-dev/arckhe-ia-sem-censura-defensiva/tree/main/kit/guias">guias</a> — as 3 rotas, ferramentas, segurança do modelo, custo e problemas comuns</li>
+<li><a href="https://github.com/linnoff88-dev/arckhe-ia-sem-censura-defensiva/tree/main/kit/scripts">scripts</a> — checador de endpoint, laboratório, checagem com escopo e guarda ociosa</li>
+<li><a href="https://github.com/linnoff88-dev/arckhe-ia-sem-censura-defensiva/blob/main/kit/verificacao/STATUS.md">STATUS</a> — o que foi testado e o que depende da sua conta</li></ul>
 <p>Passo a passo no <a href="../guia/">guia</a>.</p></section>
 <section class="card etica"><h2>A regra</h2><p>Só sistemas seus ou com permissêo por escrito. Escopo registrado antes, laboratório sintético primeiro, credenciais fora do chat. Na RunPod, pare o Pod e confira EXITED.</p></section>
 

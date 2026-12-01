@@ -1,8 +1,8 @@
 # IA sem censura, do jeito certo ê¢â¬â seu prêÂ³prio modelo para seguranêÂ§a defensiva
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -118,6 +118,6 @@ ConteêÂºdo aberto e gratuito do **[ARCKHê AI](https://ARCKHê AI)**.
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
