@@ -1,6 +1,6 @@
 # Uncensored AI, the right way — your own model for defensive security
 
-[![Uncensored AI, the right way](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-sem-censura-defensiva/
+[![Uncensored AI, the right way](https://linnoff88-dev.github.io/arckhe-ia-sem-censura-defensiva/guia/)](https://linnoff88-dev.github.io/arckhe-ia-sem-censura-defensiva/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 

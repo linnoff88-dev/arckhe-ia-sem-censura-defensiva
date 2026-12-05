@@ -1,6 +1,6 @@
 # IA sin censura, bien utilizada — tu propio modelo para seguridad defensiva
 
-[![IA sin censura, bien utilizada](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-sem-censura-defensiva/
+[![IA sin censura, bien utilizada](https://linnoff88-dev.github.io/arckhe-ia-sem-censura-defensiva/guia/)](https://linnoff88-dev.github.io/arckhe-ia-sem-censura-defensiva/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
